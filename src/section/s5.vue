@@ -6,9 +6,10 @@
     <img class="line absolute hidden md:block" src="@/section/s5/line.svg" />
     <div class="cir1 absolute"></div>
     <div class="cir2 absolute"></div>
-    <div class="t1 absolute" data-aos="fade-up" data-aos-delay="0">蘆洲捷運站5分鐘<br>輕軌F06站散步圈</div>
+    <div class="t1 absolute" data-aos="fade-up" data-aos-delay="0">蘆洲捷運站5分鐘<br>便捷交通輕鬆串聯</div>
     <div class="t2 absolute" data-aos="fade-up" data-aos-delay="0">擁3高4捷4特快交通路網</div>
-    <div class="t3 absolute" data-aos="fade-up" data-aos-delay="0">「日進學」車行約5分鐘一橋就到蘆洲捷運站，散步3分鐘抵輕軌F06站，未來一站就到蘆洲。享強大交通動能鄰近中和新蘆線、環狀線、機場線、五泰輕軌4捷串聯大台北。出門轉彎直上台64，快接國道1號、汐五高、五楊高，配合台65、新北環快，台1甲快速道路，南來北往東西暢行通勤首選。</div>
+    <!--<div class="t3 absolute" data-aos="fade-up" data-aos-delay="0">「日進學」車行約5分鐘一橋就到蘆洲捷運站，散步3分鐘抵輕軌F06站，未來一站就到蘆洲。享強大交通動能鄰近中和新蘆線、環狀線、機場線、五泰輕軌4捷串聯大台北。出門轉彎直上台64，快接國道1號、汐五高、五楊高，配合台65、新北環快，台1甲快速道路，南來北往東西暢行通勤首選。</div> -->
+    <div class="t3 absolute" data-aos="fade-up" data-aos-delay="0">「日進學」車行約5分鐘一橋就到蘆洲捷運站，享強大交通動能，鄰近中和新蘆線、環狀線、機場線、五泰輕軌，4捷串聯大台北。出門轉彎直上台64，快接國道1號、汐五高、五楊高，配合台65、新北環快、台1甲快速道路，南來北往、東西暢行，通勤首選。</div>
     <div class="t4 absolute">交通が便利</div>
     <div class="t5 absolute">CONVENIENT TRANSPORT</div>
     <div class="slider absolute">
@@ -26,12 +27,12 @@
         :modules="modules"
         @swiper="setSwiper"
       >
-        <swiper-slide>
+      <!--  <swiper-slide>
           <div class="relative">
             <img src="@/section/s5/1.jpg" />
             <div class="txt">五泰輕軌示意圖</div>
           </div>
-        </swiper-slide>
+        </swiper-slide> -->
         <swiper-slide>
           <div class="relative">
             <img src="@/section/s5/2.jpg" />

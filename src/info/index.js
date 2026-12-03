@@ -1,6 +1,8 @@
 const caseName = "得邦日進學"
 
 export default {
+    caseid: "69005e5b-268c-4e3f-8802-8427d16e7a8b",
+    case_code: "wl3", // B 系統 (service-sys) 用
     meta: {
         title: caseName,
         description: caseName,
@@ -33,10 +35,45 @@ export default {
         title: "我想了解",
         subTitle: "歡迎預約，將有專人與您聯絡，我們將竭誠為您服務",
     },
-    // 底下2個 沒項目就會隱藏
-    room_type: ["兩房","三房"],
-    ctime: ["早上","下午","晚上"],
-    //budget: ["900-1,000萬","1,100-1,200萬","1,200-1,300萬","1,300-1,400萬","1,400-1,500萬"],
+    // 控制表單欄位（新系統格式）
+    //性別
+    formConfig: {
+        gender: {
+            enabled: false,    // 原本沒有性別欄位
+            required: false
+        }
+    },
+    //各種欄位
+    selectFields: {
+        room_type: {
+            title: "需求房型",
+            type: "select",
+            hold: "請選擇房型",
+            option: ["兩房", "三房"],
+            required: false,
+            //apiB: "room_type" // B API 對應欄位
+        },
+        ctime: {
+            title: "可聯絡的時段",
+            type: "select",
+            hold: "請選擇時段",
+            option: ["早上", "下午", "晚上"],
+            required: false,
+            apiB: "budget" // B API 對應欄位
+        },
+        //budget: { title: "購屋預算", type: "select", hold: "請選擇預算", option: ["900-1,000萬","1,100-1,200萬","1,200-1,300萬","1,300-1,400萬","1,400-1,500萬"], required: false },
+    },
+    //縣市地區
+    locationConfig: {
+        city: {
+            enabled: true,
+            required: false
+        },
+        area: {
+            enabled: true,     // ⚠️ 不能單獨 true
+            required: false
+        }
+    },
     navList: [
         {
             name: "首購天堂",
