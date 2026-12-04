@@ -36,15 +36,36 @@ export default {
           title: "需求房型",
           hold: "請選擇房型",
           option: ["兩房","三房"],
-          bypass:false,
+          type: "select",
+          required: false,
         },
         budget: {
           title: "購屋預算",
           hold: "請選擇區間",
           option: ["601-800萬","801-1,000萬","1,001-1,200萬","1,201-1,400萬","1,400萬以上"],
-          bypass:false, //必填開啟使用
+          type: "select",
+          required: false, //必填開啟使用
         },
   },
+    // 控制表單欄位（新系統格式）
+    //性別
+    formConfig: {
+        gender: {
+            enabled: false, // 原本沒有性別欄位
+            required: false
+        }
+    },
+    //縣市地區
+    locationConfig: {
+        city: {
+            enabled: true,
+            required: false
+        },
+        area: {
+            enabled: true,
+            required: false
+        }
+    },
     navList: [
         {
             name: "大城之境",
