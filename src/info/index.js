@@ -30,12 +30,32 @@ export default {
         title: "預約賞屋",
         subTitle: "",
     },
+    // 控制表單欄位
+    //性別
+    formConfig: {
+        gender: {
+            enabled: false,    // ✅ 控制顯示 / 隱藏
+            required: false    // ✅ 是否必填（通常不會必填）
+        }
+    },
     selectFields: {
         room_type: {
+            type: "select",
             hold: "需求房型",
             option: ["兩房", "三房"],
-            bypass: false,
+            required: false,
         },
+    },
+    //縣市地區
+    locationConfig: {
+        city: {
+            enabled: true,
+            required: false
+        },
+        area: {
+            enabled: true,     // ⚠️ 不能單獨 true
+            required: false
+        }
     },
     navList: [
         {
@@ -59,4 +79,4 @@ export default {
             offset: "",
         },
     ],
-}
+}
